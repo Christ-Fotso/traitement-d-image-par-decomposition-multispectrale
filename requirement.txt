@@ -1,0 +1,8 @@
+tkinterdnd2
+Pillow
+requests
+numpy
+scipy
+matplotlib
+folium
+#pip install -r requirements.txt
